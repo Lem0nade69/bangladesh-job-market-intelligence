@@ -1,0 +1,128 @@
+{
+  "tfidf": "skipped: fewer than 2 IT families with enough postings",
+  "clusters": {
+    "cluster_0": {
+      "size": 46,
+      "top_terms": [
+        "mbbs",
+        "medicine",
+        "surgery",
+        "fcps",
+        "college",
+        "medical",
+        "physicians",
+        "fellowship"
+      ],
+      "main_title_family": "Other",
+      "purity_pct": 32.6
+    },
+    "cluster_1": {
+      "size": 112,
+      "top_terms": [
+        "marketing",
+        "business",
+        "administration",
+        "bba",
+        "sales",
+        "mba",
+        "master",
+        "executive"
+      ],
+      "main_title_family": "Sales",
+      "purity_pct": 56.2
+    },
+    "cluster_2": {
+      "size": 303,
+      "top_terms": [
+        "degree",
+        "master",
+        "discipline",
+        "science",
+        "university",
+        "diploma",
+        "management",
+        "officer"
+      ],
+      "main_title_family": "Executive / Officer (General)",
+      "purity_pct": 16.5
+    },
+    "cluster_3": {
+      "size": 60,
+      "top_terms": [
+        "textile",
+        "engineering",
+        "industrial",
+        "science",
+        "merchandiser",
+        "bsc",
+        "apparel",
+        "merchandising"
+      ],
+      "main_title_family": "Merchandiser (RMG)",
+      "purity_pct": 33.3
+    },
+    "cluster_4": {
+      "size": 111,
+      "top_terms": [
+        "accounting",
+        "finance",
+        "business",
+        "administration",
+        "master",
+        "mba",
+        "accounts",
+        "commerce"
+      ],
+      "main_title_family": "Accounts / Finance",
+      "purity_pct": 72.1
+    },
+    "cluster_5": {
+      "size": 132,
+      "top_terms": [
+        "engineering",
+        "science",
+        "computer",
+        "bsc",
+        "electrical",
+        "mechanical",
+        "electronic",
+        "sc"
+      ],
+      "main_title_family": "Other",
+      "purity_pct": 19.7
+    },
+    "cluster_6": {
+      "size": 70,
+      "top_terms": [
+        "management",
+        "human",
+        "resource",
+        "business",
+        "administration",
+        "chain",
+        "supply",
+        "bba"
+      ],
+      "main_title_family": "HR / Admin",
+      "purity_pct": 48.6
+    },
+    "cluster_7": {
+      "size": 72,
+      "top_terms": [
+        "class",
+        "professor",
+        "minimum",
+        "relevant",
+        "division",
+        "cgpa",
+        "phd",
+        "university"
+      ],
+      "main_title_family": "Teacher / Education",
+      "purity_pct": 52.8
+    }
+  },
+  "cluster_vs_title_rules_ARI": 0.131,
+  "da_vs_ds": "skipped: n DA=22, DS=4 (need 10+ each)",
+  "skill_salary": "skipped: no skill reaches the minimum sample size"
+}

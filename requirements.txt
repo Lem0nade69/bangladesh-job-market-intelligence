@@ -1,0 +1,21 @@
+# Core analysis
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4        # advanced analysis only (TF-IDF, clustering)
+
+# Notebooks
+jupyterlab>=4.1
+ipykernel>=6.29
+
+# Data collection
+python-jobspy            # BDJobs public JSON endpoints (MIT licence). Keep it updated: pip install -U python-jobspy
+requests>=2.31
+pyyaml>=6.0
+
+# Testing
+pytest>=8.0
+
+# PostgreSQL is used through the psql command-line tool (installed with PostgreSQL),
+# so no Python database driver is needed.

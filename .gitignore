@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Secrets / local config ---
+.env
+config/local.yaml
+*.pem
+
+# --- Data ---
+# Raw scraped pages and full job descriptions are NOT committed:
+# they are third-party content we may not have the right to redistribute.
+# Collection is reproducible via src/collection/ instead.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/robots/
+data/interim/*
+!data/interim/.gitkeep
+# Processed data stays local. Un-comment the jobs_public.csv line ONLY after the
+# licence of the source dataset (Cleaned_BDJobs.csv) is confirmed.
+data/processed/*
+!data/processed/.gitkeep
+# !data/processed/jobs_public.csv
+
+# --- Reports that embed row-level data ---
+reports/sql_results.txt
+
+# --- Power BI ---
+# .pbix files can embed the full dataset. Commit only after checking
+# that it uses the public, description-free table.
+powerbi/*.pbix
+!powerbi/.gitkeep
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

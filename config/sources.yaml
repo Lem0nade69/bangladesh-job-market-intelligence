@@ -1,0 +1,86 @@
+# Candidate data sources for the Bangladesh Job Market Intelligence project.
+#
+# status:
+#   candidate     -> may be collected from IF robots.txt allows AND the ToS review passes
+#   manual_only   -> no automated access; postings may be recorded by hand (small sample)
+#   excluded_tos  -> ToS forbids automated collection; audited for documentation only
+#
+# test_paths are example URLs paths we *intend* to request. After opening the site
+# in your browser, replace them with the real paths you see (search page, detail page).
+# Each host (incl. subdomains) has its own robots.txt, so list every host separately.
+
+user_agent: "BDJobMarketResearch/0.1 (+https://github.com/YOUR_GITHUB_USERNAME/bangladesh-job-market-intelligence; contact: YOUR_EMAIL)"
+
+sources:
+  - name: BDJobs (main site)
+    host: https://bdjobs.com
+    status: candidate
+    tos_url: https://bdjobs.com/tos.asp
+    test_paths:
+      - /h/jobs
+      - /h/details/1546294
+      - /jobsearch.asp
+
+  - name: BDJobs (www)
+    host: https://www.bdjobs.com
+    status: candidate
+    tos_url: https://bdjobs.com/tos.asp
+    test_paths:
+      - /
+      - /jobsearch.asp
+
+  - name: BDJobs (job detail subdomain)
+    host: https://jobs.bdjobs.com
+    status: candidate
+    tos_url: https://bdjobs.com/tos.asp
+    test_paths:
+      - /jobdetails.asp
+
+  - name: BDJobs (API host)
+    host: https://api.bdjobs.com
+    status: candidate
+    tos_url: https://bdjobs.com/tos.asp
+    test_paths:
+      - /Jobs/api/JobSearch/GetJobSearch
+
+  - name: Chakri.com
+    host: https://www.chakri.com
+    status: candidate
+    tos_url: null   # find and record it
+    test_paths: [/, /jobs]
+
+  - name: Skill.jobs
+    host: https://skill.jobs
+    status: candidate
+    tos_url: null
+    test_paths: [/, /browse-jobs]
+
+  - name: Shomvob
+    host: https://shomvob.com
+    status: candidate
+    tos_url: null
+    test_paths: [/, /jobs]
+
+  - name: nextjobz
+    host: https://nextjobz.com.bd
+    status: candidate
+    tos_url: null
+    test_paths: [/, /jobs]
+
+  - name: LinkedIn
+    host: https://www.linkedin.com
+    status: excluded_tos
+    tos_url: https://www.linkedin.com/legal/user-agreement
+    test_paths: [/jobs/search]
+
+  - name: Indeed
+    host: https://www.indeed.com
+    status: excluded_tos
+    tos_url: https://www.indeed.com/legal
+    test_paths: [/jobs]
+
+  - name: Glassdoor
+    host: https://www.glassdoor.com
+    status: excluded_tos
+    tos_url: https://www.glassdoor.com/about/terms.htm
+    test_paths: [/Job/index.htm]
