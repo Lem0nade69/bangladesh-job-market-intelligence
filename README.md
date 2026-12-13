@@ -195,9 +195,8 @@ See [reports/limitations.md](reports/limitations.md) for further details.
 
 Computer Science & Engineering
 
-- [https://www.linkedin.com/in/fahim-shahriar-limon-659473380/](Linkedin)
-- [https://github.com/Lem0nade69](Github)
-
+- [LinkedIn](https://www.linkedin.com/in/fahim-shahriar-limon-659473380/)
+- [GitHub](https://github.com/Lem0nade69)
 ---
 
 *This project is an independent analysis of a secondary job-advertisement dataset. Its findings should not be interpreted as a complete census of Bangladesh's labour market.*
